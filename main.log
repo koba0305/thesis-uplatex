@@ -1,4 +1,4 @@
-This is e-upTeX, Version 3.141592653-p4.1.2-u2.02-251130-2.6 (utf8.uptex) (TeX Live 2026) (preloaded format=uplatex 2026.3.22)  10 NOV 2026 03:34
+This is e-upTeX, Version 3.141592653-p4.1.2-u2.02-251130-2.6 (utf8.uptex) (TeX Live 2026) (preloaded format=uplatex 2026.3.22)  7 DEC 2026 23:31
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -809,9 +809,12 @@ Package hyperref Info: Link coloring OFF on input line 43.
 \@outlinefile=\write5
 \openout5 = `main.out'.
 
+
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
 Package biblatex Info: Trying to load language 'english'...
 Package biblatex Info: ... file 'english.lbx' found.
-
 (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/lbx/english.lbx
 File: english.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 )
@@ -868,50 +871,15 @@ LaTeX Font Info:    Font shape `JT2/gt/m/n' will be
 (Font)              scaled to size 23.0061pt on input line 52.
 LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
 (Font)              scaled to size 23.0061pt on input line 52.
- (./main.toc
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 2
-.
 
-(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd
-File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 2
-.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omllmm.fd
-File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-2.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omslmsy.fd
-File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-2.
-
-(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd
-File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 2.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 2.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 2.
-LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 6.47278pt on input line 2.
-LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
-(Font)              scaled to size 4.62341pt on input line 2.
- [3
-
-
-])
+No file main.toc.
 \tf@toc=\write6
 \openout6 = `main.toc'.
 
- [4]
-(./chapters/01_introduction.tex
+[3
+
+
+] (./chapters/01_introduction.tex
 第1章
 LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
 (Font)              scaled to size 19.17792pt on input line 1.
@@ -953,10 +921,34 @@ LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
 (Font)              scaled to size 7.39746pt on input line 98.
 LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
 (Font)              scaled to size 4.62341pt on input line 99.
+LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
+(Font)              scaled to size 4.62341pt on input line 99.
 LaTeX Font Info:    Font shape `JT2/mc/m/n' will be
 (Font)              scaled to size 8.32214pt on input line 106.
 LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
 (Font)              scaled to size 8.32214pt on input line 106.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 1
+07.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd
+File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 1
+07.
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omllmm.fd
+File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
+107.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omslmsy.fd
+File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
+107.
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd
+File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+)
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <12> on input line 107.
 LaTeX Font Info:    External font `lmex10' loaded for size
@@ -982,6 +974,14 @@ File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 [40
 
 ] [41]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 302.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 302.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 302.
+LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
+(Font)              scaled to size 6.47278pt on input line 302.
 LaTeX Font Info:    Calculating math sizes for size <> on input line 304.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <> on input line 304.
@@ -1017,59 +1017,86 @@ Underfull \hbox (badness 1194) in paragraph at lines 487--488
 
 [48] [49] [50] [51]) (./chapters/05_preliminary_evaluation.tex [52]
 第6章
+
+Package hyperref Warning: Suppressing empty link on input line 16.
+
 [53
 
 ] [54]
+
+Package hyperref Warning: Suppressing empty link on input line 70.
+
 File: figures/experiment/p1_1.png Graphic file (type bmp)
 <figures/experiment/p1_1.png>
 File: figures/images/p1_1screenshot.png Graphic file (type bmp)
 <figures/images/p1_1screenshot.png>
+
+Package hyperref Warning: Suppressing empty link on input line 87.
+
 File: figures/experiment/p2_1.png Graphic file (type bmp)
 <figures/experiment/p2_1.png>
 File: figures/images/p2_1screenshot.png Graphic file (type bmp)
 <figures/images/p2_1screenshot.png>
- [55]
+[55]
+
+Package hyperref Warning: Suppressing empty link on input line 104.
+
 File: figures/experiment/p3_1.png Graphic file (type bmp)
 <figures/experiment/p3_1.png>
 File: figures/images/p3_1screenshot.png Graphic file (type bmp)
 <figures/images/p3_1screenshot.png>
+
+Package hyperref Warning: Suppressing empty link on input line 121.
+
 File: figures/experiment/p4_1.png Graphic file (type bmp)
 <figures/experiment/p4_1.png>
 File: figures/images/p4_1screenshot.png Graphic file (type bmp)
 <figures/images/p4_1screenshot.png>
- [56]
+[56]
+
+Package hyperref Warning: Suppressing empty link on input line 138.
+
 File: figures/experiment/p5_1.png Graphic file (type bmp)
 <figures/experiment/p5_1.png>
 File: figures/images/p5_1screenshot.png Graphic file (type bmp)
 <figures/images/p5_1screenshot.png>
+
+Package hyperref Warning: Suppressing empty link on input line 156.
+
 File: figures/experiment/p6_1.png Graphic file (type bmp)
 <figures/experiment/p6_1.png>
 File: figures/images/p6_1screenshot.png Graphic file (type bmp)
 <figures/images/p6_1screenshot.png>
- [57]
+[57]
+
+Package hyperref Warning: Suppressing empty link on input line 173.
+
 File: figures/experiment/p7_1.png Graphic file (type bmp)
 <figures/experiment/p7_1.png>
 File: figures/images/p7_1screenshot.png Graphic file (type bmp)
 <figures/images/p7_1screenshot.png>
+
+Package hyperref Warning: Suppressing empty link on input line 190.
+
 File: figures/experiment/p8_1.png Graphic file (type bmp)
 <figures/experiment/p8_1.png>
 File: figures/images/p8_1screenshot.png Graphic file (type bmp)
 <figures/images/p8_1screenshot.png>
- [58] [59]) (./chapters/06_improvement.tex [60]
+[58] [59]) (./chapters/06_improvement.tex [60]
 第7章
-) (./chapters/07_evaluation.tex [61
+[61
 
-]
+] [62] [63] [64]) (./chapters/07_evaluation.tex [65]
 第8章
-) (./chapters/08_discussion.tex [62
+[66
 
-]
+]) (./chapters/08_discussion.tex [67] [68]
 第9章
-) (./chapters/09_conclusion.tex [63
+) (./chapters/09_conclusion.tex [69
 
 ]
 第10章
-) [64
+) [70
 
 ]
 LaTeX Font Info:    Font shape `JT2/gt/m/it' in size <10> not available
@@ -1088,27 +1115,41 @@ LaTeX Font Info:    Font shape `JY2/mc/m/sc' in size <10> not available
 (Font)              Font shape `JY2/mc/m/n' tried instead on input line 69.
 LaTeX Font Info:    Font shape `JY2/mc/m/n' will be
 (Font)              scaled to size 9.24683pt on input line 69.
- [65
+ [71
 
-] [66] (./main.aux)
+] [72] (./main.aux)
  ***********
 pLaTeX2e <2023-02-14u04>+1, based on
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 424D57AF1667F17737292DB8706A2AA8;7277.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main.out':
+(rerunfilecheck)             Before: D41D8CD98F00B204E9800998ECF8427E;0
+(rerunfilecheck)             After:  F856B4DA5D16CFF3112959430202112F;7420.
+
+Package biblatex Warning: Please rerun LaTeX.
+(biblatex)                Page breaks have changed.
+
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 23037 strings out of 468171
- 398553 string characters out of 5434473
- 1318795 words of memory out of 5000000
- 51597 multiletter control sequences out of 15000+600000
+ 23026 strings out of 468171
+ 398459 string characters out of 5434473
+ 1310597 words of memory out of 5000000
+ 51588 multiletter control sequences out of 15000+600000
  804212 words of font info for 163 fonts, out of 8000000 for 9000
  934 hyphenation exceptions out of 8191
- 84i,8n,93p,1055b,2350s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,8n,93p,1055b,1785s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.dvi (71 pages, 313728 bytes).
+Output written on main.dvi (76 pages, 298476 bytes).
