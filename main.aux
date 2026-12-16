@@ -90,7 +90,7 @@
 \@writefile{lof}{\addvspace {10\jsc@mpt }}
 \@writefile{lot}{\addvspace {10\jsc@mpt }}
 \@writefile{toc}{\contentsline {section}{\numberline {3.1}用語および設計上の定義}{19}{section.23}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.1}色ずれおよびRGBずれ}{19}{subsection.24}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.1}色ズレおよびRGBずれ}{19}{subsection.24}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.1.2}欠損}{20}{subsection.25}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.1.3}帯状ノイズ}{20}{subsection.26}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.1.4}ノイズ}{21}{subsection.27}\protected@file@percent }
@@ -112,145 +112,137 @@
 \@writefile{lot}{\addvspace {10\jsc@mpt }}
 \@writefile{toc}{\contentsline {section}{\numberline {4.1}システム概要}{31}{section.42}\protected@file@percent }
 \@writefile{toc}{\contentsline {section}{\numberline {4.2}システム構成}{32}{section.43}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.1}入力データ生成・解析部}{32}{subsection.44}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.2}パラメータ管理部}{32}{subsection.45}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.3}センサ入力部}{32}{subsection.46}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.4}グリッチ生成部}{33}{subsection.47}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.5}ライブ壁紙描画部}{33}{subsection.48}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.6}ユーザインタフェース部}{33}{subsection.49}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {4.3}入力データの生成と解析}{34}{section.50}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.1}画像生成・解析を事前処理とした理由}{34}{subsection.51}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.2}Pollinations.aiを用いた元画像の生成}{35}{subsection.52}\protected@file@percent }
-\newlabel{lst:image-generation-url}{{4.1}{35}{元画像生成用URLの例}{lstlisting.53}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.1}元画像生成用URLの例}{35}{lstlisting.53}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.3}生成画像の解析}{36}{subsection.61}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{色情報の抽出}{36}{section*.62}\protected@file@percent }
-\newlabel{lst:extracted-palette}{{4.2}{36}{抽出したカラーパレットの例}{lstlisting.63}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.2}抽出したカラーパレットの例}{36}{lstlisting.63}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsubsection}{その他の画像特徴量}{36}{section*.71}\protected@file@percent }
-\newlabel{lst:image-features}{{4.3}{37}{画像特徴量の例}{lstlisting.72}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.3}画像特徴量の例}{37}{lstlisting.72}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.4}描画設定へのパック}{37}{subsection.76}\protected@file@percent }
-\newlabel{lst:pack-request}{{4.4}{37}{描画用データ生成のリクエスト例}{lstlisting.77}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.4}描画用データ生成のリクエスト例}{37}{lstlisting.77}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.5}生成画像の位置づけ}{38}{subsection.81}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {4.4}解析結果に基づくグリッチ生成}{39}{section.82}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.1}JSONデータの読み込み}{39}{subsection.83}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\numberline {第5章}グリッチライブ壁紙動作システム}{40}{chapter.84}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.1}開発環境とプログラム構成}{32}{subsection.44}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.2}処理の流れ}{32}{subsection.45}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4.3}入力データと描画設定}{32}{section.46}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.1}JSONデータの構成}{32}{subsection.47}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.2}色情報とレイヤ設定}{33}{subsection.48}\protected@file@percent }
+\newlabel{lst:render-palette}{{4.1}{33}{描画に用いるカラーパレットの例}{lstlisting.49}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.1}描画に用いるカラーパレットの例}{33}{lstlisting.49}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.3}グリッチパラメータとプリセット}{33}{subsection.58}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3.4}JSONの配置と読み込み}{34}{subsection.59}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4.4}入力データ作成のための画像生成・解析}{35}{section.60}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.1}Pollinations.aiを用いた元画像の生成}{35}{subsection.61}\protected@file@percent }
+\newlabel{lst:image-generation-url}{{4.2}{35}{元画像生成用URLの例}{lstlisting.62}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.2}元画像生成用URLの例}{35}{lstlisting.62}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.2}生成画像からの色情報の抽出}{35}{subsection.70}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.3}その他の画像特徴量}{35}{subsection.71}\protected@file@percent }
+\newlabel{lst:analysis-features}{{4.3}{36}{解析結果に保持する特徴量の例}{lstlisting.72}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.3}解析結果に保持する特徴量の例}{36}{lstlisting.72}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.4}描画設定へのパック}{36}{subsection.76}\protected@file@percent }
+\newlabel{lst:pack-input}{{4.4}{36}{パック処理への入力例}{lstlisting.77}{}}
+\@writefile{lol}{\contentsline {lstlisting}{\numberline {4.4}パック処理への入力例}{36}{lstlisting.77}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.5}現行システムにおける位置づけ}{36}{subsection.81}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4.5}Androidライブ壁紙への描画}{37}{section.82}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5.1}ライブ壁紙サービス}{37}{subsection.83}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5.2}OpenGL ESによる描画}{37}{subsection.84}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5.3}シェーダによるグリッチ生成}{37}{subsection.85}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5.4}描画レイヤの構成と合成}{38}{subsection.87}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4.1}{\ignorespaces 1フレームにおける描画呼び出しの構成}}{39}{table.88}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5.5}描画更新}{39}{subsection.90}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4.6}端末操作に応じた動的表現}{40}{section.91}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.6.1}センサ情報の取得}{40}{subsection.92}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.6.2}傾き情報の算出}{40}{subsection.93}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.6.3}ゆらにおけるパララックス}{40}{subsection.95}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.6.4}ザビにおけるグリッチ強度の変化}{41}{subsection.96}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4.7}ユーザインタフェース}{41}{section.97}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.7.1}プリセットの選択}{41}{subsection.98}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.7.2}ライブ壁紙への適用}{42}{subsection.99}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4.8}描画負荷の制御}{42}{section.100}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4.9}動作環境}{42}{section.101}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {第5章}予備評価}{43}{chapter.102}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\jsc@mpt }}
 \@writefile{lot}{\addvspace {10\jsc@mpt }}
-\@writefile{toc}{\contentsline {section}{\numberline {5.1}システム概要}{40}{section.85}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.2}システム構成}{41}{section.86}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.1}開発環境とプログラム構成}{41}{subsection.87}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.2}処理の流れ}{41}{subsection.88}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.3}入力データと描画設定}{41}{section.89}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.3.1}JSONデータの構成}{41}{subsection.90}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.3.2}色情報とレイヤ設定}{42}{subsection.91}\protected@file@percent }
-\newlabel{lst:render-palette}{{5.1}{42}{描画に用いるカラーパレットの例}{lstlisting.92}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {5.1}描画に用いるカラーパレットの例}{42}{lstlisting.92}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.3.3}グリッチパラメータとプリセット}{42}{subsection.101}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.3.4}JSONの配置と読み込み}{43}{subsection.102}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.4}入力データ作成のための画像生成・解析}{44}{section.103}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.1}Pollinations.aiを用いた元画像の生成}{44}{subsection.104}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.2}生成画像からの色情報の抽出}{44}{subsection.105}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.3}その他の画像特徴量}{44}{subsection.106}\protected@file@percent }
-\newlabel{lst:analysis-features}{{5.2}{44}{解析結果に保持する特徴量の例}{lstlisting.107}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {5.2}解析結果に保持する特徴量の例}{44}{lstlisting.107}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.4}描画設定へのパック}{45}{subsection.111}\protected@file@percent }
-\newlabel{lst:pack-input}{{5.3}{45}{パック処理への入力例}{lstlisting.112}{}}
-\@writefile{lol}{\contentsline {lstlisting}{\numberline {5.3}パック処理への入力例}{45}{lstlisting.112}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.5}現行システムにおける位置づけ}{45}{subsection.116}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.5}Androidライブ壁紙への描画}{46}{section.117}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.1}ライブ壁紙サービス}{46}{subsection.118}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.2}OpenGL ESによる描画}{46}{subsection.119}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.3}シェーダによるグリッチ生成}{46}{subsection.120}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.4}描画レイヤの構成と合成}{47}{subsection.122}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {5.1}{\ignorespaces 1フレームにおける描画呼び出しの構成}}{48}{table.123}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.5}描画更新}{48}{subsection.125}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.6}端末操作に応じた動的表現}{49}{section.126}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.6.1}センサ情報の取得}{49}{subsection.127}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.6.2}傾き情報の算出}{49}{subsection.128}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.6.3}ゆらにおけるパララックス}{49}{subsection.130}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.6.4}ザビにおけるグリッチ強度の変化}{50}{subsection.131}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.7}ユーザインタフェース}{50}{section.132}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.7.1}プリセットの選択}{50}{subsection.133}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.7.2}ライブ壁紙への適用}{51}{subsection.134}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {5.7.3}パラメータの調整}{51}{subsection.135}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.8}描画負荷の制御}{51}{section.136}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {5.9}動作環境}{51}{section.137}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\numberline {第6章}予備評価}{53}{chapter.138}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.1}評価概要}{43}{section.103}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1.1}提示刺激と評価方法}{43}{subsection.104}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5.1}{\ignorespaces 予備評価で使用した8種類のプリセット}}{44}{table.105}\protected@file@percent }
+\newlabel{tab:preliminary_presets}{{5.1}{44}{予備評価で使用した8種類のプリセット}{table.105}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1.2}参加者および実施方法}{44}{subsection.106}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1.3}提示刺激と評価尺度}{45}{subsection.107}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.2}評価結果}{45}{section.108}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{P1：Default}{45}{section*.109}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.1}{\ignorespaces P1（Default）の評価結果（左）と壁紙のスクリーンショット（右）}}{45}{figure.110}\protected@file@percent }
+\newlabel{fig:p1_result}{{5.1}{45}{P1（Default）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.110}{}}
+\@writefile{toc}{\contentsline {paragraph}{P2：Depth}{45}{section*.111}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.2}{\ignorespaces P2（Depth）の評価結果（左）と壁紙のスクリーンショット（右）}}{46}{figure.112}\protected@file@percent }
+\newlabel{fig:p2_result}{{5.2}{46}{P2（Depth）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.112}{}}
+\@writefile{toc}{\contentsline {paragraph}{P3：Vivid}{46}{section*.113}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.3}{\ignorespaces P3（Vivid）の評価結果（左）と壁紙のスクリーンショット（右）}}{46}{figure.114}\protected@file@percent }
+\newlabel{fig:p3_result}{{5.3}{46}{P3（Vivid）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.114}{}}
+\@writefile{toc}{\contentsline {paragraph}{P4：Thin}{46}{section*.115}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.4}{\ignorespaces P4（Thin）の評価結果（左）と壁紙のスクリーンショット（右）}}{47}{figure.116}\protected@file@percent }
+\newlabel{fig:p4_result}{{5.4}{47}{P4（Thin）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.116}{}}
+\@writefile{toc}{\contentsline {paragraph}{P5：Corrupt}{47}{section*.117}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.5}{\ignorespaces P5（Corrupt）の評価結果（左）と壁紙のスクリーンショット（右）}}{47}{figure.118}\protected@file@percent }
+\newlabel{fig:p5_result}{{5.5}{47}{P5（Corrupt）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.118}{}}
+\@writefile{toc}{\contentsline {paragraph}{P6：Drift}{47}{section*.119}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.6}{\ignorespaces P6（Drift）の評価結果（左）と壁紙のスクリーンショット（右）}}{48}{figure.120}\protected@file@percent }
+\newlabel{fig:p6_result}{{5.6}{48}{P6（Drift）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.120}{}}
+\@writefile{toc}{\contentsline {paragraph}{P7：Quiet}{48}{section*.121}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.7}{\ignorespaces P7（Quiet）の評価結果（左）と壁紙のスクリーンショット（右）}}{48}{figure.122}\protected@file@percent }
+\newlabel{fig:p7_result}{{5.7}{48}{P7（Quiet）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.122}{}}
+\@writefile{toc}{\contentsline {paragraph}{P8：Neon}{48}{section*.123}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5.8}{\ignorespaces P8（Neon）の評価結果（左）と壁紙のスクリーンショット（右）}}{49}{figure.124}\protected@file@percent }
+\newlabel{fig:p8_result}{{5.8}{49}{P8（Neon）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.124}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.1}評価結果のまとめ}{49}{subsection.125}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.3}考察と今後の方針}{49}{section.126}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {第6章}システムおよび評価方法の改良}{51}{chapter.127}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\jsc@mpt }}
 \@writefile{lot}{\addvspace {10\jsc@mpt }}
-\@writefile{toc}{\contentsline {section}{\numberline {6.1}評価概要}{53}{section.139}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.1.1}提示刺激と評価方法}{53}{subsection.140}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {6.1}{\ignorespaces 予備評価で使用した8種類のプリセット}}{54}{table.141}\protected@file@percent }
-\newlabel{tab:preliminary_presets}{{6.1}{54}{予備評価で使用した8種類のプリセット}{table.141}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.1.2}参加者および実施方法}{54}{subsection.142}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.1.3}提示刺激と評価尺度}{55}{subsection.143}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {6.2}評価結果}{55}{section.144}\protected@file@percent }
-\@writefile{toc}{\contentsline {paragraph}{P1：Default}{55}{section*.145}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.1}{\ignorespaces P1（Default）の評価結果（左）と壁紙のスクリーンショット（右）}}{55}{figure.146}\protected@file@percent }
-\newlabel{fig:p1_result}{{6.1}{55}{P1（Default）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.146}{}}
-\@writefile{toc}{\contentsline {paragraph}{P2：Depth}{55}{section*.147}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.2}{\ignorespaces P2（Depth）の評価結果（左）と壁紙のスクリーンショット（右）}}{56}{figure.148}\protected@file@percent }
-\newlabel{fig:p2_result}{{6.2}{56}{P2（Depth）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.148}{}}
-\@writefile{toc}{\contentsline {paragraph}{P3：Vivid}{56}{section*.149}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.3}{\ignorespaces P3（Vivid）の評価結果（左）と壁紙のスクリーンショット（右）}}{56}{figure.150}\protected@file@percent }
-\newlabel{fig:p3_result}{{6.3}{56}{P3（Vivid）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.150}{}}
-\@writefile{toc}{\contentsline {paragraph}{P4：Thin}{56}{section*.151}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.4}{\ignorespaces P4（Thin）の評価結果（左）と壁紙のスクリーンショット（右）}}{57}{figure.152}\protected@file@percent }
-\newlabel{fig:p4_result}{{6.4}{57}{P4（Thin）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.152}{}}
-\@writefile{toc}{\contentsline {paragraph}{P5：Corrupt}{57}{section*.153}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.5}{\ignorespaces P5（Corrupt）の評価結果（左）と壁紙のスクリーンショット（右）}}{57}{figure.154}\protected@file@percent }
-\newlabel{fig:p5_result}{{6.5}{57}{P5（Corrupt）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.154}{}}
-\@writefile{toc}{\contentsline {paragraph}{P6：Drift}{57}{section*.155}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.6}{\ignorespaces P6（Drift）の評価結果（左）と壁紙のスクリーンショット（右）}}{58}{figure.156}\protected@file@percent }
-\newlabel{fig:p6_result}{{6.6}{58}{P6（Drift）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.156}{}}
-\@writefile{toc}{\contentsline {paragraph}{P7：Quiet}{58}{section*.157}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.7}{\ignorespaces P7（Quiet）の評価結果（左）と壁紙のスクリーンショット（右）}}{58}{figure.158}\protected@file@percent }
-\newlabel{fig:p7_result}{{6.7}{58}{P7（Quiet）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.158}{}}
-\@writefile{toc}{\contentsline {paragraph}{P8：Neon}{58}{section*.159}\protected@file@percent }
-\@writefile{lof}{\contentsline {figure}{\numberline {6.8}{\ignorespaces P8（Neon）の評価結果（左）と壁紙のスクリーンショット（右）}}{59}{figure.160}\protected@file@percent }
-\newlabel{fig:p8_result}{{6.8}{59}{P8（Neon）の評価結果（左）と壁紙のスクリーンショット（右）}{figure.160}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {6.2.1}評価結果のまとめ}{59}{subsection.161}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {6.3}考察と今後の方針}{59}{section.162}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\numberline {第7章}システムおよび評価方法の改良}{61}{chapter.163}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6.1}予備評価を踏まえた設計方針}{51}{section.128}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6.2}グリッチ表現の改良}{52}{section.129}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6.3}プリセット構成と選択方法の見直し}{54}{section.130}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6.4}評価方法の再設計}{55}{section.131}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {第7章}本評価}{56}{chapter.132}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\jsc@mpt }}
 \@writefile{lot}{\addvspace {10\jsc@mpt }}
-\@writefile{toc}{\contentsline {section}{\numberline {7.1}予備評価を踏まえた設計方針}{61}{section.164}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {7.2}グリッチ表現の改良}{62}{section.165}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {7.3}プリセット構成と選択方法の見直し}{64}{section.166}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {7.4}評価方法の再設計}{65}{section.167}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\numberline {第8章}本評価}{66}{chapter.168}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7.1}評価目的}{56}{section.133}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7.2}実験条件}{56}{section.134}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2.1}評価参加者}{56}{subsection.135}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2.2}使用端末および実験環境}{57}{subsection.136}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2.3}提示するグリッチ表現}{57}{subsection.137}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7.3}評価方法}{57}{section.138}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3.1}実験手順}{57}{subsection.139}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3.2}アンケート項目}{57}{subsection.140}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {7.1}{\ignorespaces 各壁紙に対するアンケート項目}}{58}{table.141}\protected@file@percent }
+\newlabel{tab:questionnaire}{{7.1}{58}{各壁紙に対するアンケート項目}{table.141}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.4}結果}{58}{section.142}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4.1}各壁紙に対する評価}{58}{subsection.143}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {7.2}{\ignorespaces 各壁紙に対する5段階評価の平均値}}{58}{table.144}\protected@file@percent }
+\newlabel{tab:evaluation_results}{{7.2}{58}{各壁紙に対する5段階評価の平均値}{table.144}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4.2}最も好まれた壁紙}{59}{subsection.145}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {7.3}{\ignorespaces 最も好みであった壁紙の選択結果}}{59}{table.146}\protected@file@percent }
+\newlabel{tab:preferred_wallpaper}{{7.3}{59}{最も好みであった壁紙の選択結果}{table.146}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4.3}自由記述による評価}{59}{subsection.147}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7.5}分析}{60}{section.148}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {第8章}考察}{61}{chapter.149}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\jsc@mpt }}
 \@writefile{lot}{\addvspace {10\jsc@mpt }}
-\@writefile{toc}{\contentsline {section}{\numberline {8.1}評価目的}{66}{section.169}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {8.2}実験条件}{66}{section.170}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {8.3}実験条件}{66}{section.171}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {8.4}実験条件}{66}{section.172}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {8.4.1}評価参加者}{66}{subsection.173}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {8.4.2}使用端末および実験環境}{67}{subsection.174}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {8.4.3}提示するグリッチ表現}{67}{subsection.175}\protected@file@percent }
-\@writefile{lot}{\contentsline {table}{\numberline {8.1}{\ignorespaces 本評価に使用したグリッチライブ壁紙}}{67}{table.176}\protected@file@percent }
-\newlabel{tab:evaluation_presets}{{8.1}{67}{本評価に使用したグリッチライブ壁紙}{table.176}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {8.5}評価方法}{68}{section.177}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {8.5.1}実験手順}{68}{subsection.178}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {8.5.2}アンケート項目}{68}{subsection.179}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {8.6}結果}{68}{section.180}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {8.7}分析}{68}{section.181}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\numberline {第9章}考察}{69}{chapter.182}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {8.1}グリッチ表現に対する選好と個人差}{61}{section.150}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {8.2}ライブ壁紙としてのグリッチ表現の適性}{62}{section.151}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {8.3}パーソナライズを考慮した表現設計}{62}{section.152}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {8.4}本研究の限界}{63}{section.153}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {第9章}結論}{64}{chapter.154}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\jsc@mpt }}
 \@writefile{lot}{\addvspace {10\jsc@mpt }}
-\@writefile{toc}{\contentsline {section}{\numberline {9.1}グリッチ表現に対する選好}{69}{section.183}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {9.2}動的表現が壁紙利用に与える影響}{69}{section.184}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {9.3}個人差}{69}{section.185}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {9.4}パーソナライズの有効性}{69}{section.186}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {9.5}本研究の限界}{69}{section.187}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{\numberline {第10章}結論}{70}{chapter.188}\protected@file@percent }
-\@writefile{lof}{\addvspace {10\jsc@mpt }}
-\@writefile{lot}{\addvspace {10\jsc@mpt }}
-\@writefile{toc}{\contentsline {section}{\numberline {10.1}本研究のまとめ}{70}{section.189}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {10.2}今後の課題}{70}{section.190}\protected@file@percent }
-\abx@aux@read@bbl@mdfivesum{nobblfile}
-\abx@aux@read@bblrerun
-\gdef \@abspage@last{75}
+\@writefile{toc}{\contentsline {section}{\numberline {9.1}本研究のまとめ}{64}{section.155}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {9.2}今後の課題}{64}{section.156}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{参考文献}{66}{chapter*.157}\protected@file@percent }
+\abx@aux@read@bbl@mdfivesum{9F8D2478DBBB2F959C6F3C4B407A4E6E}
+\abx@aux@defaultrefcontext{0}{dearman2012wallpaper}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{murray2013avatar}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{nwagu2023chai}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{android16_wallpaper}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{menkman2011momentum}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{ito2013datamoshing}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{moradi2004glitch}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{morgan2019calculated}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{bedireristi2019glitch}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{parikh2020generative}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{krzyzaniak2022engaging}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{android_wallpaper_service}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{apple_live_photo_wallpaper}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{apple_ios26_spatial_scenes}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{lin2012bewellplus}{none/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{murnane2020narrative}{none/global//global/global/global}
+\gdef \@abspage@last{72}
