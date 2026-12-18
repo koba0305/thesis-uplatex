@@ -1,4 +1,4 @@
-This is e-upTeX, Version 3.141592653-p4.1.2-u2.02-251130-2.6 (utf8.uptex) (TeX Live 2026) (preloaded format=uplatex 2026.3.22)  17 DEC 2026 09:44
+This is e-upTeX, Version 3.141592653-p4.1.2-u2.02-251130-2.6 (utf8.uptex) (TeX Live 2026) (preloaded format=uplatex 2026.3.22)  19 DEC 2026 01:33
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -925,7 +925,7 @@ LaTeX Font Info:    Font shape `JY2/gt/m/n' will be
 
 
 
-] [2] [3] [4] [5]) (./chapters/02_background.tex [6]
+] [2] [3] [4]) (./chapters/02_background.tex [5] [6]
 第2章
 [7
 
@@ -1086,8 +1086,17 @@ pLaTeX2e <2023-02-14u04>+1, based on
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
 Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: 211A996E9204D3BFC979763F16A0FCB0;6572.
+
+Package biblatex Warning: Please (re)run Biber on the file:
+(biblatex)                main
+(biblatex)                and rerun LaTeX afterwards.
+
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
@@ -1101,4 +1110,4 @@ Here is how much of TeX's memory you used:
  934 hyphenation exceptions out of 8191
  84i,8n,93p,1055b,2350s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.dvi (72 pages, 313784 bytes).
+Output written on main.dvi (72 pages, 310660 bytes).

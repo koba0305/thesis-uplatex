@@ -4,9 +4,9 @@
 \contentsline {chapter}{\numberline {第1章}序論}{1}{chapter.2}%
 \contentsline {section}{\numberline {1.1}研究背景}{1}{section.3}%
 \contentsline {section}{\numberline {1.2}研究課題}{3}{section.4}%
-\contentsline {section}{\numberline {1.3}研究目的}{4}{section.5}%
-\contentsline {section}{\numberline {1.4}本研究のアプローチ}{4}{section.6}%
-\contentsline {section}{\numberline {1.5}本論文の構成}{5}{section.7}%
+\contentsline {section}{\numberline {1.3}研究目的}{3}{section.5}%
+\contentsline {section}{\numberline {1.4}本研究のアプローチ}{3}{section.6}%
+\contentsline {section}{\numberline {1.5}本論文の構成}{4}{section.7}%
 \contentsline {chapter}{\numberline {第2章}背景および関連研究}{7}{chapter.8}%
 \contentsline {section}{\numberline {2.1}グリッチ表現}{7}{section.9}%
 \contentsline {section}{\numberline {2.2}デジタル表現としてのグリッチ}{9}{section.10}%
